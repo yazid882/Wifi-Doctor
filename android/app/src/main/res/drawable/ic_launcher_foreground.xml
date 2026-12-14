@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WiFi arcs + medical cross badge, 108dp adaptive-icon canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- WiFi arcs (centre 48,72) -->
+    <path
+        android:pathData="M16.8,54 A36,36 0 0,1 79.2,54"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M27.2,60 A24,24 0 0,1 68.8,60"
+        android:strokeWidth="7"
+        android:strokeColor="#D6EAF8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M37.6,66 A12,12 0 0,1 58.4,66"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- dot -->
+    <path
+        android:pathData="M48,76 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0"
+        android:fillColor="#FFFFFF" />
+    <!-- medical badge -->
+    <path
+        android:pathData="M78,34 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M74.5,25 h7 v5.5 h5.5 v7 h-5.5 v5.5 h-7 v-5.5 h-5.5 v-7 h5.5 z"
+        android:fillColor="#E5484D" />
+</vector>
