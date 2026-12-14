@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Speed test / diagnostics / ads. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Read Wi-Fi connection info (SSID/RSSI/frequency/link speed). -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- API 33+: unlocks the SSID. neverForLocation = we never derive
+         location from Wi-Fi scans. Requested at runtime only after the
+         web UI explains why; never at startup. -->
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:usesPermissionFlags="neverForLocation" />
+    <!-- Below API 33 the SSID requires location permission. maxSdkVersion
+         keeps location out of the app entirely on Android 13+, where
+         NEARBY_WIFI_DEVICES above is used instead. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"
+        android:maxSdkVersion="32" />
+    <!-- Required by Google Play / AdMob for advertising ID access. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WifiDoctor"
+        android:usesCleartextTraffic="false">
+
+        <!-- AdMob App ID: Google TEST ID by default (see app/build.gradle.kts;
+             override with -PadmobAppId=... for the real Play release). -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
