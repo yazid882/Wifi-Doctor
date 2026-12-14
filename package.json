@@ -1,0 +1,10 @@
+{
+  "description": "WiFi Doctor (Mhtidap) \u2014 Android WebView UI + pure logic tests",
+  "name": "wifi-doctor",
+  "private": true,
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

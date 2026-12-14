@@ -1,0 +1,29 @@
+# Android / Gradle build outputs
+android/build/
+android/app/build/
+.gradle/
+**/.gradle/
+local.properties
+*.apk
+*.aab
+
+# Signing — never commit keystores or keys
+*.keystore
+*.jks
+keystore.properties
+
+# Secrets / local config
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
